@@ -7,10 +7,14 @@
 
 .site-header {
     text-align: center;
+    width: fit-content;
+    max-width: 50%;
+    margin: 0 auto;
 }
 
 .navbar {
     display: block;
+    width: 100%;
 }
 
 .nav-item {
