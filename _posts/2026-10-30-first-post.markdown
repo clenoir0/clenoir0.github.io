@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "this is my new home!"
+title:  "new tidings"
 date:   2026-10-30 00:00:01
 preview: https://i.postimg.cc/PxXdbN0c/MVI-1122.jpg
 ---
